@@ -1,0 +1,14 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
